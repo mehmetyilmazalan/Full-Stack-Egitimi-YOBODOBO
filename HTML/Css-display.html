@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 200px;
+            border: 2px solid black;
+            margin-bottom: 80px;
+            padding: 10px;
+            overflow: hidden;
+            display: inline-block;
+            margin-right: 20px;
+
+
+        }
+
+        .flex-container{
+            display: flex;
+            justify-content:space-between ;
+            background-color: rgb(165, 162, 162);
+            padding: 20px;
+
+        }
+
+        .flex-item{
+            background-color:bisque;
+            padding: 20px;
+            margin: 3px;
+        }
+        
+        .grid-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            background-color: thistle;
+            padding: 20px;
+        }
+
+        .grid-item{
+            background-color: ivory;
+            padding: 20px;
+            margin: 10px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Öğelerin Nasıl Görüntüleneceğini Belirtiriz</h1>
+    
+    <div class="box">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eligendi necessitatibus dolore aspernatur laudantium impedit obcaecati dicta. Obcaecati vitae quae, nostrum officiis earum iure, quaerat corrupti omnis expedita quas saepe sunt!</div>
+
+    <div class="box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat quidem cumque, blanditiis impedit quam quasi ut ipsum sit quibusdam consectetur expedita officiis, voluptatum excepturi quo at alias repellendus. Voluptas, commodi!</div>
+
+    <a href="">Lorem ipsum dolor sit amet.</a>
+    <span>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas enim cupiditate atque reiciendis quis, quos minima quasi eligendi? Necessitatibus impedit dolore beatae earum voluptatem recusandae suscipit molestias maxime fugit at.</span>
+
+    <br><br>
+
+
+
+    <div class="flex-container">
+        <div class="flex-item">İtem 1</div>
+        <div class="flex-item">İtem 2</div>
+        <div class="flex-item">İtem 3</div>
+        <div class="flex-item">İtem 4</div>
+        <div class="flex-item">İtem 5</div>
+        <div class="flex-item">İtem 6</div>
+        <div class="flex-item">İtem 7</div>
+        <div class="flex-item">İtem 8</div>
+        <div class="flex-item">İtem 9</div>
+        <div class="flex-item">İtem 10</div>
+
+    </div>
+    <br><br>
+
+    <div class="grid-container">
+        <div class="grid-item">İtem 1</div>
+        <div class="grid-item">İtem 2</div>
+        <div class="grid-item">İtem 3</div>
+        <div class="grid-item">İtem 1</div>
+        <div class="grid-item">İtem 5</div>
+        <div class="grid-item">İtem 6</div>
+        <div class="grid-item">İtem 7</div>
+        <div class="grid-item">İtem 8</div>
+        <div class="grid-item">İtem 9</div>
+        <div class="grid-item">İtem 10</div>
+        <div class="grid-item">İtem 11</div>
+        <div class="grid-item">İtem 12</div>
+        <div class="grid-item">İtem 13</div>
+        <div class="grid-item">İtem 14</div>
+        <div class="grid-item">İtem 15</div>
+        <div class="grid-item">İtem 16</div>
+    </div>
+</body>
+</html>

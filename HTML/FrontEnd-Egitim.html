@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="FrontEnd-Egitim Öğreniyorum">
+    <meta name="keywords" content="html,websitesi,FrontEnd-Egitim">
+    <meta name="author" content="Mehmetyilmazalan mehmetyilmazalan@gmail.com">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <!--<meta http-equiv="refresh" content="10"> --> 
+    <title>Web Sitem</title>
+</head>
+
+
+
+<body style="background-color: rgba(220, 231, 231, 0.99);">
+    <h1>-Merhaba Ben Mehmet Yılmaz Alan-</h1>
+    <h2>Konular Ve Uygulamalı Örnekleri Aşağıdadır...</h2>
+    <ol>
+        <h4>
+            <li>Link Bağlantısı Ekleme</li>
+        </h4>
+
+        <a href="https://obs.beykent.edu.tr/oibs/std/login.aspx" 
+            target="_blank"
+            title="OBS Sayfası" 
+            >Beykent Üniversitesi OBS Sayfası  </a>
+            
+        <h4>
+            <li>Resim/Fotoğraf Ekleme</li>
+        </h4> 
+            
+            <a href="https://www.instagram.com/" 
+            title="İnstagram'a Git" 
+            target="_blank">
+            <img src="../wwwroot/foto.jpg" width="200px" alt="İnstagram Pp">
+            </a>
+
+        <h4>
+            <li>Ses Dosyası Ekleme</li>
+        </h4>
+
+            <audio src="../wwwroot/Ahiyan - Kurtulmak (Official Video).mp3"
+             controls   muted  loop ></audio>
+
+        <h4>
+            <li>Video Ekleme</li>
+        </h4>
+
+            <video src="../wwwroot/Ahiyan - Kurtulmak (Official Video).mp4" width="300"
+            controls  muted loop ></video>
+
+        <h4>
+            <li>Metin Biçimlendirme</li>
+        </h4>
+            
+            <p>Bu bir Normal yazıdır.</p>
+            <p>Bu bir <b>Kalın</b> yazıdır.</p>
+            <p>Bu bir <i>İtalik</i> yazıdır.</p>
+            <p>Bu bir <big>Büyük</big> yazıdır.</p>
+            <p>Bu bir <small>Küçük</small> yazıdır.</p>
+            <p>Bu bir <sub>Alt Sembol</sub> yazıdır.</p>
+            <p>Bu bir <sup>Üst Sembol</sup> yazıdır.</p>
+            <p>Bu bir <ins>Altı Çizgili</ins> yazıdır.</p>
+            <p>Bu bir <del>Üstü Çizgili</del> yazıdır.</p>
+            <p>Bu bir <mark>Fosforlu</mark> yazıdır.</p>
+            
+            
+        <h4>
+            <li>Listeler</li>
+            <ol type="A">
+            <li>Sıralı</li>
+            <li>Sırasız</li>
+            <li>Açıklamalı Listeler Oluşturma</li>
+            </ol>
+        </h4>
+
+        <h5>Açıklamalı Listeler</h5>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Web sitesinin elemanlarını göstermeye yarar.</dd>
+
+                <dt>CSS</dt>
+                <dd>Web sitesinin görünümünü düzenlemeye yarar.</dd>
+            </dl>
+
+
+
+        <h4>
+            <li>Tablo Oluşturma</li>
+        </h4>
+
+            <table style="background-color: black;" width="560">
+                <tr style="background-color: aqua;">
+                    <th width="80">Pazartesi</th>
+                    <th width="80">Salı</th>
+                    <th width="80">Çarşamba</th>
+                    <th width="80">Perşembe</th>
+                    <th width="80">Cuma</th>
+                    <th width="80">Cumartesi</th>
+                    <th width="80">Pazar</th>
+                    
+                </tr>
+
+                <tr align="center" style="background-color: beige;">
+                    <th>9-5</th>
+                    <th>9-5</th>
+                    <th>9-5</th>
+                    <th>9-5</th>
+                    <th>9-5</th>
+                    <th>Tatil</th>
+                    <th>Tatil</th>
+
+                </tr>
+            </table>
+    
+        
+
+        <h4>
+            <li>Renkler</li>
+        </h4>
+
+            <p style="background-color: burlywood; color: blueviolet;">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Quis id cumque beatae ex temporibus autem error maiores odit sit.
+             Voluptate totam impedit voluptatibus nesciunt. 
+            Dolor veritatis nulla ad voluptatem quos.
+            </p>
+            
+
+
+        <h4>
+            <li>Span-Div Etiketleri</li>
+        </h4>
+
+            <span style="background-color: brown;">Bu bir span textidir "İnline".</span>
+            
+            <div style="background-color: chocolate;">Bu bir div textidir "Block".</div>
+
+
+        <h4>
+            <li>İframe Etiketleri</li>
+        </h4>
+
+            <iframe src="https://www.wikipedia.com" width="700" height="500"
+            frameborder="0"></iframe> 
+            <br><br>
+
+            <iframe src="reklam.html" frameborder="1" width="100" height="100"></iframe>
+
+
+
+        <h4>
+            <li>Buton Ekleme</li>
+        </h4>
+            <!-- <button disbled > butonu etkisiz kılar-->
+            <a href="https://google.com">
+                <button style="background-color: blueviolet; 
+                                             color: rgb(20, 205, 76); 
+                                                 border-radius: 10px;"
+                                                 
+                > Google </button></a>
+
+                <br>
+                <br>
+                <br>
+
+
+            
+            <button onclick="tikla()" style="background-color: blueviolet; 
+                                             color: rgb(20, 205, 76); 
+                                                 border-radius: 10px;"
+                                                 
+            > Tıkla </button>
+
+            <p id="butonyazisi">Butona Bas</p>
+
+            <script>
+                function tikla()
+                {
+                    document.getElementById("butonyazisi").innerHTML="Butona Bastınız..!"
+                }
+            </script>
+
+
+
+
+        <h4>
+            <li>Form Oluşturma</li>
+        </h4>
+
+
+            <form>
+                <label for="isim">İsim:</label>
+                <input type="text" name="isim" id="isim" required> <br> <br>
+
+                <label for="soyisim">Soyisim:</label>
+                <input type="text" name="soyisim" id="soyisim" required> <br> <br>
+
+                <label for="telNo">Telefon Numarası:</label>
+                <input type="tel" name="telNo" id="telNo" required> <br> <br>
+
+                <label for="sifre">Şifre:</label>
+                <input type="password" name="sifre" id="sifre" 
+                    min="8" max="12" 
+                    pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@#$%^&+=!]).{8,}" > <br> <br>
+
+
+                <label for="mail">E posta:</label>
+                <input type="email" name="mail" id="mail" required> <br> <br>
+
+                <label for="dogumtarihi">Doğum Tarihi:</label>
+                <input type="date" name="dogumtarihi" id="dogumtarihi"> <br> <br> 
+
+                <label for="kardes">Kardeş Sayısı:</label>
+                <input type="number" name="kardes" id="kardes" min="0" max="30"> <br> <br>
+
+                <label for="cinsiyet">Cinsiyet:</label>
+
+                <label for="kadın">Kadın:</label>
+                <input type="radio" name="cinsiyet" id="kadın" value="kadın">
+
+                <label for="erkek">Erkek:</label>
+                <input type="radio" name="cinsiyet" id="erkek" value="erkek"> <br><br>
+
+                <label for="mevki">Mevki:</label>
+                <select name="mevki" id="mevki">
+
+                    <option value="kaleci">Kaleci</option>
+                    <option value="ortaSaha">Orta Saha</option>
+                    <option value="forver">Forvet</option>
+
+                </select> <br> <br>
+
+                <label for="aktifMi">Aktif Oynuyor Musunuz?:</label>
+                <input type="checkbox" name="aktifMi" id="aktifMi"> <br> <br>
+
+                <label for="özgecmis">Kendinizden Bahseder Misiniz?</label><br>
+                <textarea name="özgecmis" id="özgecmis" cols="80" rows="5" 
+                    
+                    maxlength="300" placeholder="Max 300 kelime ile anlatınız...">
+                
+                </textarea> <br> <br>
+
+                <label for="cv">Cv Yükle:</label> <br>
+                <input type="file" name="cv"  accept=".pdf"> <br><br>
+
+                <label for="renk">Ayakkabı Rengini Seçiniz:</label>
+                <input type="color" name="renk" id="renk" > <br><br>
+
+                <label for="randevu">Randevu Gününü Seçiniz:</label>
+                <input type="datetime-local" name="randevu" id="randevu" required> <br><br>
+
+                <label for="yetenekli">Kendinizi Ne Kadar Yetenekli Görüyorsunuz?</label>
+                <input type="range" name="yetenekli" min="0" max="100" step="10" > <br> <br>
+
+
+                <input type="reset">
+                <input type="submit">
+
+            </form>
+
+
+
+
+
+
+
+    </ol>
+
+
+
+
+    
+    
+</body>
+</html>
