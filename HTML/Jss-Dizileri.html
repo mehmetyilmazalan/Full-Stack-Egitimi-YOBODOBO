@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizilier</title>
+</head>
+<body>
+
+
+    
+    <script>
+
+        let emptyArray = [];
+        console.log(emptyArray)
+
+        let mixedArray = ["Salam" , 312 , 124 , "KV" , "EDHO" , 34.5];
+        console.log(mixedArray);
+
+        let lengthArray = mixedArray.length;
+        console.log(lengthArray);
+
+        let firstEleman = mixedArray[0];
+        console.log(firstEleman);
+        let sonEleman = mixedArray[lengthArray-1];
+        console.log(sonEleman);
+
+
+        let addEleman = mixedArray.push("Eleman Eklendi");
+        console.log(mixedArray);
+        let basEleman = mixedArray.unshift("Baş Eleman Eklendi");
+        console.log(mixedArray);
+
+
+        let removeElement = mixedArray.shift();
+        console.log(mixedArray);
+        removeElement = mixedArray.pop();
+        console.log(mixedArray);
+
+        let numberArray = [1 , 33 , 9 , 27 , 11 , 17 , 10 , 7 , 94];
+
+        numberArray.sort((a,b)=>a-b);
+        console.log(numberArray);
+        numberArray.sort((b,a)=>a-b);
+        console.log(numberArray);
+        numberArray.reverse();
+        console.log(numberArray);
+
+        
+        
+        let slicedArray = numberArray.slice(7,9);
+        console.log(slicedArray);
+        let concatArray = mixedArray.concat(slicedArray);
+        console.log(concatArray);
+        let isPresent = concatArray.includes("EDHO");
+        console.log(isPresent);
+        let indexElement = concatArray.indexOf("EDHO");
+        console.log(indexElement);
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fonksiyonlar</title>
+</head>
+<body>
+    
+    
+    <script>
+        function selamla(){
+            console.log("SELAM ! Naber")
+        }
+        
+        selamla();
+
+        function selamla(name="Misafir"){
+            console.log("SELAM " + name + " Naber !")
+        }
+        selamla();
+        selamla("Yılmaz");
+
+
+        function square(number){
+           
+            return number*number;
+        }
+
+        console.log(square(7));
+
+
+        let anonimFunction= function anon(){
+            console.log("Ben anonim fonksiyonum.")
+        }
+        anonimFunction();
+
+        let multipy = (x,y) => x*y
+        console.log(multipy(2,8));
+
+        (function(){
+            console.log("Zaman Doldu...")
+        })();
+
+
+    </script>
+</body>
+</html>

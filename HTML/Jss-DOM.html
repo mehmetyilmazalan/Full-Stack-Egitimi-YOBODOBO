@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        h1{
+            color: rgb(255, 0, 0);
+
+        }
+    </style>
+</head>
+<body>
+
+
+    <ul id="itemList">
+        <li>İtem 1</li>
+        <li>İtem 2</li>
+        <li>İtem 3</li>
+    </ul>
+
+    <button id="button">Click</button>
+
+    <h1 id="header">Hello Word!</h1>
+    <p>Lorem ipsum dolor sit amet consectetur.</p>
+    <button id="btn">Tıklayın.</button>
+    
+
+
+    <script>
+
+        let header = document.getElementById("header");
+        let button = document.getElementById("btn");
+        let paragraph = document.querySelector("p");
+
+        console.log(header.textContent);
+        console.log(paragraph.textContent);
+
+        header.textContent="New Header";
+        paragraph.innerHTML="This is a new paragraph";
+
+
+        header.style.color = "blue";
+        header.style.fontSize="20px";
+        paragraph.style.backgroundColor = "pink";
+
+
+        let newElement=document.createElement("p");
+        newElement.id="newElement";
+        newElement.textContent="Yeni element paragrafı oluşturuldu."; 
+        document.body.appendChild(newElement);
+
+        document.body.removeChild(button);
+
+
+        let ul=document.createElement("ul")
+        for(let i =1 ; i<=5 ; i++){
+            let li=document.createElement("li")
+            li.textContent = `Item ${i}`;
+            ul.appendChild(li)
+        }
+        document.body.appendChild(ul)
+
+
+        let itemList = document.getElementById("itemList")
+
+        itemList.addEventListener("click", function(event){
+            if(event.target.tagName === "LI"){
+                alert(event.target.textContent)
+            }
+
+        })
+
+
+
+        document.getElementById("button").addEventListener("click", function(){
+            let newItem =document.createElement("li")
+            newItem.textContent = `Item ${itemList.children.length + 1 }`;
+            itemList.appendChild(newItem)
+        })
+
+
+
+
+
+
+        
+
+
+
+
+
+
+    </script>
+</body>
+</html>
